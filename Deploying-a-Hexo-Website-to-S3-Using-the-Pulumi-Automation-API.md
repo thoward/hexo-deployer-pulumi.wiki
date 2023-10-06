@@ -457,7 +457,7 @@ module.exports = async function(args) {
 };
 ```
 
-### Using the Plugin
+## Using the Plugin
 
 For the last step of this process, we need to install the plugin into our Hexo project. If you were to publish this to NPM as a module, that would be as simple as running `npm install hexo-deployer-pulumi` to add it to the project. However, if you've been following along at home, you can test this out without publishing it by moving the module code we just created into the `node_modules` subfolder in your Hexo project, and adding the dependency into the `package.json`, like any other Node module.
 
