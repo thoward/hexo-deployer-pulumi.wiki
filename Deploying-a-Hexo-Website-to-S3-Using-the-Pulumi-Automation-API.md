@@ -22,7 +22,7 @@ Hexo is a fast and simple static-site generator, powered by Node.js. It has a wi
 - [Install and configure Node.js](https://heynode.com/tutorial/install-nodejs-locally-nvm/)
 - [Install and configure Hexo](https://hexo.io/docs/)
 
-## Before we Start: Getting setup with Pulumi, AWS, and Hexo
+## Before you start: Getting setup with Pulumi, AWS, and Hexo
 
 If you've never used Pulumi with AWS before, follow [these instructions](https://www.pulumi.com/docs/clouds/aws/get-started/) to get your environment setup. 
 
