@@ -1,16 +1,16 @@
 # Deploying a Hexo Website to S3 Using the Pulumi Automation API
 
-In the vast world of static site generators, [Hexo] stands out because it is so easy to get started with, and to extend with plugins. But this article isn't *really* about Hexo, rather it's about Pulumi and its powerful Automation API that makes doing things like writing a S3 deployment plugin super easy to accomplish. 
+In the vast world of static site generators, [Hexo] stands out because it is so easy to get started with, and to extend with plugins. But this article isn't *really* about Hexo, rather it's about [Pulumi] and its powerful [Automation API](https://www.pulumi.com/automation/) that makes doing things like writing a S3 deployment plugin super easy to accomplish. 
 
 ## Goals
 
-In this article we will build a plugin for the Hexo static-site generator that uses the Pulumi Automation API to deploy a static site to Amazon S3.
+In this article we will build a plugin for the Hexo static-site generator that uses the [Pulumi Automation API](https://www.pulumi.com/automation/) to deploy a static site to Amazon S3.
 
 This article is intended for intermediate users of Pulumi who are interested in learning how to use the Automation API and are comfortable authoring Node.js code. 
 
 ## What is the Pulumi Automation API?
 
-[Pulumi](https://www.pulumi.com/) is an infrastructure-as-code (IaC) tool used to define and manage cloud resources using the programming languages that you already know and love. The [Pulumi Automation API](https://www.pulumi.com/automation/) is a powerful feature that allows you to run Pulumi programs directly from code, enabling you to automate infrastructure deployments, updates, and many other tasks.
+[Pulumi] is an infrastructure-as-code (IaC) tool used to define and manage cloud resources using the programming languages that you already know and love. The [Pulumi Automation API](https://www.pulumi.com/automation/) is a powerful feature that allows you to run Pulumi programs directly from code, enabling you to automate infrastructure deployments, updates, and many other tasks.
 
 ## What is Hexo? 
 
@@ -477,3 +477,4 @@ In this article, we've explored how you can use the [Pulumi Automation API](http
 Remember that this is a basic example, and a production-grade website deployment system would require more advanced configurations and additional components. For example, you might want to configure [Amazon Cloudfront](https://aws.amazon.com/cloudfront/) as a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) in front of S3, or use [Route 53](https://aws.amazon.com/route53/) to map a custom domain to your website. You could even create a [blue/green deploy system using Lambda@Edge](https://dev.to/jimmydqv/cloudfront-deployments-with-lambda-edge-4jmh) to ensure reliable zero-latency updates on a critical web property. With the Pulumi Automation API you could easily expand this deployment plugin to do all of that and more.
 
 [hexo]: https://hexo.io/
+[pulumi]: https://www.pulumi.com/
