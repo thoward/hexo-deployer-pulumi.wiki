@@ -1,10 +1,10 @@
-# Deploying a Hexo Website to S3 Using the Pulumi Automation API
+# Deploying a Hexo Website to Amazon S3 Using the Pulumi Automation API
 
-In the vast world of static site generators, [Hexo] stands out because it is so easy to get started with, and to extend with plugins. But this article isn't *really* about Hexo, rather it's about [Pulumi] and its powerful [Automation API](https://www.pulumi.com/automation/) that makes doing things like writing a S3 deployment plugin super easy to accomplish. 
+In the vast world of static site generators, [Hexo] stands out because it is so easy to get started with, and to extend with plugins. But this article isn't *really* about Hexo, rather it's about [Pulumi] and its powerful [Automation API](https://www.pulumi.com/automation/) that makes doing things like writing an [Amazon S3](https://aws.amazon.com/s3/) deployment plugin super easy to accomplish. 
 
 ## Goals
 
-In this article we will build a plugin for the Hexo static-site generator that uses the [Pulumi Automation API](https://www.pulumi.com/automation/) to deploy a static site to Amazon S3.
+In this article we will build a plugin for the Hexo static-site generator that uses the [Pulumi Automation API](https://www.pulumi.com/automation/) to deploy a static site to [Amazon S3](https://aws.amazon.com/s3/).
 
 This article is intended for intermediate users of Pulumi who are interested in learning how to use the Automation API and are comfortable authoring Node.js code. 
 
