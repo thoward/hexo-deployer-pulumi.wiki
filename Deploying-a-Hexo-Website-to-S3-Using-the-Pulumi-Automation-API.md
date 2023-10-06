@@ -41,7 +41,7 @@ $ hexo server
 
 If all goes well this should result in a locally running webserver hosting a website at http://localhost:4000/
 
-## Create a Deployment Plugin
+## Create a Hexo deployment plugin
 
 Here's where it gets interesting. We are going to craft a simple Node.js module that will extend Hexo to be able to deploy to Amazon S3, using the [Pulumi Automation API](https://www.pulumi.com/automation/). 
 
@@ -356,7 +356,7 @@ Finally, the main event: [`stack.up`](https://www.pulumi.com/docs/reference/pkg/
 
 Finally, we print out a summary of what Pulumi did, and return the resulting URL so the user can view the website.
 
-### The Completed Plugin Code
+## The Completed Plugin Code
 
 Here's the completed code for [`lib/deployer.js`](https://github.com/thoward/hexo-deployer-pulumi/blob/main/lib/deployer.js) all together in its final form:
 ```
