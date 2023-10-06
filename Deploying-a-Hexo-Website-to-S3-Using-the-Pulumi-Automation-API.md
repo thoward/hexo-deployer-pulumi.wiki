@@ -356,7 +356,7 @@ Finally, the main event: [`stack.up`](https://www.pulumi.com/docs/reference/pkg/
 
 Finally, we print out a summary of what Pulumi did, and return the resulting URL so the user can view the website.
 
-## The Completed Plugin Code
+## The completed plugin code
 
 Here's the completed code for [`lib/deployer.js`](https://github.com/thoward/hexo-deployer-pulumi/blob/main/lib/deployer.js) all together in its final form:
 ```
@@ -457,7 +457,7 @@ module.exports = async function(args) {
 };
 ```
 
-## Using the Plugin
+## Using the plugin
 
 For the last step of this process, we need to install the plugin into our Hexo project. If you were to publish this to NPM as a module, that would be as simple as running `npm install hexo-deployer-pulumi` to add it to the project. However, if you've been following along at home, you can test this out without publishing it by moving the module code we just created into the `node_modules` subfolder in your Hexo project, and adding the dependency into the `package.json`, like any other Node module.
 
@@ -470,7 +470,7 @@ $ hexo deploy
 
 If all is working as expected you will now see some very familiar output that looks like you just ran [`pulumi up`](https://www.pulumi.com/docs/cli/commands/pulumi_up/), and most importantly, you will have an auto-generated URL public version of your website hosted on Amazon S3. You can also go into the Pulumi web console and see your auto-generated project and stack there, like any other manually deployed stack.
 
-## Wrapping Up
+## Wrapping up
 
 In this article, we've explored how you can use the [Pulumi Automation API](https://www.pulumi.com/docs/using-pulumi/automation-api/getting-started-automation-api/) to build a simple deployment plugin for the static site generator, [Hexo]. By combining Pulumi's infrastructure-as-code capabilities with AWS services like S3, you can easily automate the deployment of websites, and any other data or code you might want to host in the cloud.
 
