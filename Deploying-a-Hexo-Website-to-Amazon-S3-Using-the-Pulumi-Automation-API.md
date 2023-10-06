@@ -12,7 +12,7 @@ This article is intended for intermediate users of Pulumi who are interested in 
 
 ## What is Hexo? 
 
-Hexo is a fast and simple static-site generator, powered by Node.js. It has a wide range of plugins making it very flexible to use for everything from blogs, technical documentation, and product websites. 
+[Hexo] is a fast and simple static-site generator, powered by Node.js. It has a wide range of [plugins](https://hexo.io/docs/plugins) making it very flexible to use for everything from blogs, technical documentation, and product websites. 
 
 ## Prerequisites
 
