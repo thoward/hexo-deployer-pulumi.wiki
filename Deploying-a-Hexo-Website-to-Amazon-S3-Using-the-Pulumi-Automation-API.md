@@ -14,17 +14,17 @@ This article is intended for intermediate users of Pulumi who are interested in 
 
 [Hexo] is a fast and simple static-site generator, powered by Node.js. It has a wide range of [plugins](https://hexo.io/docs/plugins) making it very flexible to use for everything from blogs, technical documentation, and product websites. 
 
-## Prerequisites
-
-- [Install and configure Pulumi for use with AWS](https://www.pulumi.com/docs/clouds/aws/get-started/)
-- [Install and configure Node.js](https://heynode.com/tutorial/install-nodejs-locally-nvm/)
-- [Install and configure Hexo](https://hexo.io/docs/)
-
 ## Before you start: Getting setup with Pulumi, AWS, and Hexo
 
 If you've never used Pulumi with AWS before, follow [these instructions](https://www.pulumi.com/docs/clouds/aws/get-started/) to get your environment setup. 
 
 After that, its time to [install Hexo](https://hexo.io/docs/). The [Hexo docs](https://hexo.io/docs/) cover all the details, but it should be as simple as `npm install hexo-cli -g` in most environments.
+
+### Prerequisites
+
+- [Install and configure Pulumi for use with AWS](https://www.pulumi.com/docs/clouds/aws/get-started/)
+- [Install and configure Node.js](https://heynode.com/tutorial/install-nodejs-locally-nvm/)
+- [Install and configure Hexo](https://hexo.io/docs/)
 
 ## Create a simple Hexo website
 
