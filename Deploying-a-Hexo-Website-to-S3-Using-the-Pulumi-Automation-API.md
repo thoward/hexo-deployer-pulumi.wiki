@@ -1,6 +1,6 @@
 # Deploying a Hexo Website to S3 Using the Pulumi Automation API
 
-In the vast world of static site generators, [Hexo] stands out because it is so easy to get started with and to extend it with plugins. But this article isn't really about Hexo, rather it's about Pulumi and its powerful Automation API that makes doing things like writing a S3 deployment plugin super easy to accomplish. 
+In the vast world of static site generators, [Hexo] stands out because it is so easy to get started with, and to extend with plugins. But this article isn't *really* about Hexo, rather it's about Pulumi and its powerful Automation API that makes doing things like writing a S3 deployment plugin super easy to accomplish. 
 
 ## Goals
 
